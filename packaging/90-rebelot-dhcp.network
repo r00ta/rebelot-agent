@@ -1,0 +1,6 @@
+# Initial ephemeral networking only. The agent itself never manages DHCP.
+[Match]
+Name=en* eth*
+
+[Network]
+DHCP=ipv4

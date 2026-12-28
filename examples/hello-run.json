@@ -1,0 +1,18 @@
+{
+  "api_version": "rebelot/v1alpha1",
+  "run_id": "hello-1",
+  "machine_id": "machine-01",
+  "steps": [
+    {
+      "id": "hello",
+      "kind": "script",
+      "script": {
+        "content": "echo \"Hello from $REBELOT_MACHINE_ID\"\nuname -a\n",
+        "sha256": "3a0dec27c528fbff75245029cd3176f6d03f7c02429edaa3bc1fd7f095935ebc"
+      }
+    }
+  ],
+  "completion": {
+    "action": "idle"
+  }
+}
